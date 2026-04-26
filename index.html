@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<title>Book & Coffee Shop</title>
+
+<style>
+
+/* ÜMUMİ */
+body {
+    margin: 0;
+    font-family: Arial;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+.header {
+    background: #3b2a23;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.header h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.header h2 {
+    font-family: cursive;
+    margin-top: 10px;
+}
+
+/* NAVBAR */
+nav {
+    background: #5a3e2b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTION 1 */
+.hero {
+    background: #c79e68;
+    text-align: center;
+    padding: 60px;
+    font-family: cursive;
+    font-size: 28px;
+}
+
+/* EYNİ RƏNG (məkan, kitablar, xidmətlər) */
+.section-light {
+    background: #f3d2a2;
+    padding: 50px;
+    text-align: center;
+}
+
+/* MENYU + ƏLAQƏ + KONTAKT */
+.section-dark {
+    background: #8b5e3c;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+/* ŞƏKİLLƏR */
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.images img {
+    width: 250px;
+    border-radius: 15px;
+}
+
+/* MENYU BUTTON */
+.menu-buttons button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background: #e6b980;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.menu-content {
+    display: none;
+    margin-top: 20px;
+}
+
+/* AKTİV MENYU */
+.active {
+    display: block;
+}
+
+/* KİTABLAR */
+.books span {
+    display: inline-block;
+    margin: 10px;
+    background: #eabc15;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* XİDMƏTLƏR */
+.services div {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #3b2a23;
+    color: white;
+}
+.section-services {
+    background: #d9a066; /* narıncı-qəhvəyi ton */
+    padding: 50px;
+    text-align: center;
+}
+
+.services span {
+    display: inline-block;
+    margin: 10px;
+    background: rgb(243, 211, 108);
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>drİNK</h1>
+    <h2>Book & Coffee Shop</h2>
+</div>
+
+<!-- NAV -->
+<nav>
+    <a href="#home">Ana səhifə</a>
+    <a href="#mekan">Məkan</a>
+    <a href="#menu">Menyu</a>
+    <a href="#books">Kitablar</a>
+    <a href="#services">Xidmətlər</a>
+    <a href="#footer">Kontakt</a>
+</nav>
+
+<!-- HERO -->
+<div id="home" class="hero">
+    <p>
+Book & Coffee Shop müasir və rahat mühitdə fəaliyyət göstərən kitab və qəhvə məkanıdır. 
+Məqsədimiz ziyarətçilərə sakit, səliqəli və keyfiyyətli xidmət təqdim etməkdir.
+
+Məkanımızda müxtəlif növ kitablar, isti və soyuq içkilər, həmçinin şirniyyatlar mövcuddur. 
+Hər bir müştərinin rahat vaxt keçirməsi üçün uyğun şərait yaradılmışdır.
+
+Burada siz həm fərdi şəkildə kitab oxuya, həm də dostlarınızla xoş vaxt keçirə bilərsiniz.
+</p>
+</div>
+
+<!-- MƏKAN -->
+<div id="mekan" class="section-light">
+    <h2>Ünvan: Bakı şəhəri, Nizami küçəsi 25</h2>
+
+    <div class="images">
+        <img src="coffee-and-books-stockcake.webp" alt="Coffee Shop" width="400">
+        <img src="coffee2.webp" alt="Coffee Shop" width="400">
+        <img src="coffee3.jpg" alt="Coffee Shop" width="400">
+    </div>
+</div>
+
+<!-- MENYU -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Menu</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #1e1b18;
+    color: #f5f5dc;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+/* BUTTONS */
+.buttons {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    background: #ba720d;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a67c52;
+}
+
+/* MENU GRID */
+.menu {
+    display: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.active {
+    display: flex;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    width: 220px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.price {
+    color: #c8a97e;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ MENU
+</header>
+
+<div class="buttons">
+    <button onclick="showMenu('hot')">HOT</button>
+    <button onclick="showMenu('cold')">COLD</button>
+    <button onclick="showMenu('bakery')">BAKERY</button>
+</div>
+
+<!-- HOT -->
+<div id="hot" class="menu active">
+
+    <div class="card">
+        <img src="americano.jpeg" alt="Coffee Shop" width="300">
+        <h3>Americano</h3>
+        <p class="price">3.50 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="espresso.jpeg" alt="Coffee Shop" width="300">
+        <h3>Espresso</h3>
+        <p class="price">2.50 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="capicino.jpeg" alt="Coffee Shop" width="300">
+        <h3>Cappuccino</h3>
+        <p class="price">4.00 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="cafe lattee.jpeg" alt="Coffee Shop" width="300">
+        <h3>Latte</h3>
+        <p class="price">5.00 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="latte maciato.jpeg" alt="Coffee Shop" width="300">
+        <h3>Latte Macchiato</h3>
+        <p class="price">3.80 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="hot chocolate.jpeg" alt="Coffee Shop" width="300">
+        <h3>Hot Chocolate</h3>
+        <p class="price">3.50 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="tea.jpeg" alt="Coffee Shop" width="300">
+        <h3>Tea</h3>
+        <p class="price">4.50 ₼</p>
+    </div>
+
+</div>
+
+<!-- COLD -->
+<div id="cold" class="menu">
+
+    <div class="card">
+        <img src="frappe.jpeg" alt="Coffee Shop" width="300">
+        <h3>Frappe</h3>
+        <p class="price">3.50 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="smoothie.jpeg" alt="Coffee Shop" width="300">
+        <h3>Smoothie</h3>
+        <p class="price">2.50 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="iced lattee.jpeg" alt="Coffee Shop" width="300">
+        <h3>Iced Latte</h3>
+        <p class="price">4.00 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="mocha.jpeg" alt="Coffee Shop" width="300">
+        <h3>Frozen Mocha</h3>
+        <p class="price">5.00 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="milkshake.jpeg" alt="Coffee Shop" width="300">
+        <h3>Milk Shake</h3>
+        <p class="price">3.80 ₼</p>
+    </div>
+
+</div>
+
+<!-- BAKERY -->
+<div id="bakery" class="menu">
+
+    <div class="card">
+        <img src="Croissant.jpeg" alt="Coffee Shop" width="300">
+        <h3>Croissant</h3>
+        <p class="price">3.00 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="Carrot Cake.jpeg" alt="Coffee Shop" width="300">
+        <h3>Carrot Cake</h3>
+        <p class="price">2.80 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="Cookies.jpeg" alt="Coffee Shop" width="300">
+        <h3>Cookies</h3>
+        <p class="price">3.50 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="Cheesecake.jpeg" alt="Coffee Shop" width="300">
+        <h3>Cheesecake</h3>
+        <p class="price">4.00 ₼</p>
+    </div>
+
+    <div class="card">
+        <img src="Tart.jpeg" alt="Coffee Shop" width="300">
+        <h3>Tart</h3>
+        <p class="price">5.00 ₼</p>
+    </div>
+
+</div>
+
+<script>
+function showMenu(type) {
+    document.querySelectorAll('.menu').forEach(m => m.classList.remove('active'));
+    document.getElementById(type).classList.add('active');
+}
+</script>
+
+</body>
+</html>
+
+<!-- KİTABLAR -->
+<div id="books" class="section-light">
+    <h2>Kitab növləri</h2>
+
+    <div class="books">
+        <span>Roman</span>
+        <span>Dram</span>
+        <span>Klassik</span>
+        <span>Modern klassik</span>
+        <span>Fantastik</span>
+        <span>Distopiya</span>
+        <span>Psixologiya</span>
+        <span>Fəlsəfə</span>
+        <span>Tarix</span>
+        <span>Ədəbiyyat</span>
+    </div>
+</div>
+
+<!-- XİDMƏTLƏR -->
+<div id="services" class="section-services">
+    <h2>Xidmətlər</h2>
+
+    <div class="services">
+        <span>İmza günləri</span>
+        <span>Oxu klubları</span>
+        <span>Seminarlar</span>
+        <span>Film gecələri</span>
+    </div>
+</div>
+
+<!-- KONTAKT -->
+<footer id="footer">
+    <h2>Kontakt</h2>
+    <p>Email: fatimaliyeva7@gmail.com</p>
+    <p>Tel: +994558767893 | +994506366647 | +994706673636</p>
+</footer>
+
+<!-- JS -->
+<script>
+function showMenu(type) {
+    document.querySelectorAll('.menu-content').forEach(el => {
+        el.classList.remove('active');
+    });
+
+    document.getElementById(type).classList.add('active');
+}
+</script>
+<script>
+function showMenu(type) {
+    document.querySelectorAll('.menu').forEach(m => m.classList.remove('active'));
+    document.getElementById(type).classList.add('active');
+}
+</script>
+</body>
+</html>
